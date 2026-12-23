@@ -2,6 +2,8 @@ class AboGidaError(Exception):
     """Base class for all AboGida errors."""
 class InvalidInputError(AboGidaError):
     """path text is invalid"""
+class InvalidPathError(AboGidaError):
+    """the path is unusable"""
 class PathNotFoundError(AboGidaError):
     """path does not exist"""
 class InvalidNameError(AboGidaError):
