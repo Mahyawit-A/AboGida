@@ -331,7 +331,7 @@ class FileSystem:
                     stack.append((child_path, child))
         return found
 
-    # ------------------------------------------------------------ TASK 5 (Member B)
+    # ------------------------------------------------------------ TASK 5 
     def ln_s(self, target: str, link: str) -> None:
         """Create a symbolic link `link` whose target text is `target`.
         The target need not exist. See docs/architecture.md for the rules."""
